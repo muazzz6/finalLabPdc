@@ -1,0 +1,20 @@
+{
+  "app_id": "app8",
+  "features": {
+    "chat": true,
+    "analytics": false,
+    "payments": true
+  },
+  "environment": {
+    "mode": "production",
+    "region": "us-east-1"
+  },
+  "data_source": {
+    "type": "mock",
+    "tenant_db": "tenant_8"
+  },
+  "ui_theme": {
+    "primary": "#888888",
+    "layout": "default"
+  }
+}

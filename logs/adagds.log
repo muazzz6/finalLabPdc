@@ -1,0 +1,13 @@
+2026-05-20 10:16:37,015 | INFO | MainThread | DECISION capacity={'cpu_count': 3, 'memory_gb': 17, 'gpu_available': 0, 'remote_workers': 2, 'feasible_apps': 10, 'parallelism': 3} selected=10
+2026-05-20 10:16:37,028 | INFO | ThreadPoolExecutor-0_1 | WORKER 2 built app10 in 0.01s endpoint=http://localhost:55797/app10
+2026-05-20 10:16:37,029 | INFO | ThreadPoolExecutor-0_0 | WORKER 1 built app1 in 0.01s endpoint=http://localhost:51983/app1
+2026-05-20 10:16:37,036 | INFO | ThreadPoolExecutor-0_2 | WORKER 3 built app2 in 0.01s endpoint=http://localhost:33869/app2
+2026-05-20 10:16:37,037 | INFO | ThreadPoolExecutor-0_0 | WORKER 1 built app4 in 0.01s endpoint=http://localhost:41681/app4
+2026-05-20 10:16:37,042 | INFO | ThreadPoolExecutor-0_1 | WORKER 2 built app3 in 0.01s endpoint=http://localhost:59289/app3
+2026-05-20 10:16:37,046 | INFO | ThreadPoolExecutor-0_0 | WORKER 1 built app6 in 0.01s endpoint=http://localhost:33209/app6
+2026-05-20 10:16:37,047 | INFO | ThreadPoolExecutor-0_2 | WORKER 3 built app5 in 0.01s endpoint=http://localhost:54761/app5
+2026-05-20 10:16:37,050 | INFO | ThreadPoolExecutor-0_1 | WORKER 2 built app7 in 0.01s endpoint=http://localhost:39347/app7
+2026-05-20 10:16:37,054 | INFO | ThreadPoolExecutor-0_0 | WORKER 1 built app8 in 0.01s endpoint=http://localhost:37107/app8
+2026-05-20 10:16:37,055 | INFO | ThreadPoolExecutor-0_2 | WORKER 3 built app9 in 0.01s endpoint=http://localhost:53403/app9
+2026-05-20 10:16:37,056 | INFO | MainThread | LAUNCH app10 -> http://localhost:55797/app10
+2026-05-20 10:16:37,057 | INFO | MainThread | LAUNCH app3 -> http://localhost:59289/app3

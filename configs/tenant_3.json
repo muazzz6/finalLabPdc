@@ -1,0 +1,20 @@
+{
+  "app_id": "app3",
+  "features": {
+    "chat": false,
+    "analytics": true,
+    "payments": false
+  },
+  "environment": {
+    "mode": "production",
+    "region": "us-east-1"
+  },
+  "data_source": {
+    "type": "mock",
+    "tenant_db": "tenant_3"
+  },
+  "ui_theme": {
+    "primary": "#333333",
+    "layout": "default"
+  }
+}
