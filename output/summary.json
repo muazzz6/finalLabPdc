@@ -1,0 +1,89 @@
+{
+  "capacity": {
+    "cpu_count": 3,
+    "memory_gb": 17,
+    "gpu_available": 0,
+    "remote_workers": 2,
+    "feasible_apps": 10,
+    "parallelism": 3
+  },
+  "result": {
+    "total_jobs": 10,
+    "success": 10,
+    "failed": 0,
+    "launched": [
+      {
+        "app_id": "app10",
+        "endpoint": "http://localhost:55797/app10",
+        "deployed": true
+      },
+      {
+        "app_id": "app3",
+        "endpoint": "http://localhost:59289/app3",
+        "deployed": true
+      }
+    ],
+    "details": [
+      {
+        "app_id": "app10",
+        "status": "success",
+        "elapsed": 0.007142782211303711,
+        "endpoint": "http://localhost:55797/app10"
+      },
+      {
+        "app_id": "app3",
+        "status": "success",
+        "elapsed": 0.01354360580444336,
+        "endpoint": "http://localhost:59289/app3"
+      },
+      {
+        "app_id": "app7",
+        "status": "success",
+        "elapsed": 0.008529186248779297,
+        "endpoint": "http://localhost:39347/app7"
+      },
+      {
+        "app_id": "app1",
+        "status": "success",
+        "elapsed": 0.010390520095825195,
+        "endpoint": "http://localhost:51983/app1"
+      },
+      {
+        "app_id": "app4",
+        "status": "success",
+        "elapsed": 0.007573366165161133,
+        "endpoint": "http://localhost:41681/app4"
+      },
+      {
+        "app_id": "app6",
+        "status": "success",
+        "elapsed": 0.007647275924682617,
+        "endpoint": "http://localhost:33209/app6"
+      },
+      {
+        "app_id": "app8",
+        "status": "success",
+        "elapsed": 0.007936716079711914,
+        "endpoint": "http://localhost:37107/app8"
+      },
+      {
+        "app_id": "app2",
+        "status": "success",
+        "elapsed": 0.014560699462890625,
+        "endpoint": "http://localhost:33869/app2"
+      },
+      {
+        "app_id": "app5",
+        "status": "success",
+        "elapsed": 0.01105046272277832,
+        "endpoint": "http://localhost:54761/app5"
+      },
+      {
+        "app_id": "app9",
+        "status": "success",
+        "elapsed": 0.0063991546630859375,
+        "endpoint": "http://localhost:53403/app9"
+      }
+    ]
+  }
+}
